@@ -77,7 +77,7 @@ That’s the model for rapid discovery and prototyping: practical progress under
 
 Most public-sector and government-adjacent organisations aren’t short of AI ambition. They’re short of working methods that suit an ambiguous brief, or work within policy and procurement constraints, keep staff in control, and still get to something useful and testable quickly.
 
-That’s the gap we filled. Not a big, multi-year transformation, and not a strategy document for someone else to act on. A [four-to-eight week discovery and prototyping project](/services/discovery-and-prototyping/) that finds what’s valuable, viable, feasible and usable, and leaves behind something the team can actually build on.
+That’s the gap we filled. Not a big, multi-year transformation, and not a strategy document for someone else to act on. A [four-to-eight week discovery and prototyping project](/services/discovery-alpha-and-prototyping/) that finds what’s valuable, viable, feasible and usable, and leaves behind something the team can actually build on.
 
 If you’re working through a similar brief, or trying to figure out where AI can genuinely help your organisation without the hype, [get in touch](/contact/).
 

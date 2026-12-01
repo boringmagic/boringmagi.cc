@@ -19,15 +19,16 @@ We look at what you’re doing, how, and what you want to achieve. And then we t
 
 That might mean:
 
-- [reviewing your vision or strategy](/services/reviewing-your-vision-or-strategy/)
-- [storytelling and narrative strategy](/services/storytelling-and-narrative-strategy)
-- [setting up your product foundations](/services/setting-up-your-product-foundations/)
-- [helping you develop your product roadmap](/services/designing-your-value-architecture/)
-- [getting a new thing off the ground (0 → 1)](/services/discovery-and-prototyping/)
-- [progressing a thing to its next stage (1 → _n_)](/services/leading-a-team/)
-- [reviewing your product operating or delivery model](/services/reviewing-your-product-operating-or-delivery-model/)
-- [catalysing delivery teams](/services/catalysing-delivery-teams/), or
-- [training, coaching and mentoring](/services/training-coaching-mentoring/).
+- [shaping your product strategy and vision](/services/product-strategy-and-vision/)
+- [narrative strategy and communicating change](/services/narrative-strategy-and-communicating-change/)
+- [setting up your product operating model, OKRs and roadmap](/services/product-operating-models-okrs-and-roadmaps/)
+- [measuring value with metrics and OKRs](/services/metrics-okrs-and-measuring-value/)
+- [discovery, alpha and prototyping to get a new thing off the ground (0 → 1)](/services/discovery-alpha-and-prototyping/)
+- [service design and agile delivery, from alpha to live](/services/service-design-and-agile-delivery/)
+- [interim and fractional product leadership to progress a thing to its next stage (1 → _n_)](/services/interim-and-fractional-product-leadership/)
+- [reviewing your delivery model and ways of working](/services/delivery-model-reviews-and-ways-of-working/)
+- [supporting and energising delivery teams](/services/supporting-and-energising-delivery-teams/), or
+- [product and delivery coaching and mentoring](/services/product-and-delivery-coaching-and-mentoring/).
 
 If you need a designer or a developer too, we can tap into our network.
 

@@ -81,4 +81,4 @@ The team handbook and working-in-the-open practices provided the governance evid
 
 ## Want to scale your data platform or product teams?
 
-If you’re looking to build the conditions for a growing team to do its best work, explore our services for [establishing product foundations](/services/setting-up-your-product-foundations/), [designing your OKRs and KPIs](/services/designing-your-value-architecture/), and [reviewing your vision or strategy](/services/reviewing-your-vision-or-strategy/). You can also read more about [what people say about working with Boring Magic](/testimonials/).
+If you’re looking to build the conditions for a growing team to do its best work, explore our services for [establishing product foundations](/services/product-operating-models-okrs-and-roadmaps/), [designing your OKRs and KPIs](/services/metrics-okrs-and-measuring-value/), and [reviewing your vision or strategy](/services/product-strategy-and-vision/). You can also read more about [what people say about working with Boring Magic](/testimonials/).

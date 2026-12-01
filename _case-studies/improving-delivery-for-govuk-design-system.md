@@ -92,4 +92,4 @@ One year on and the team has maintained momentum. Iterations have increased, the
 
 ## Want to try something new?
 
-If you’re looking to increase team happiness and effectiveness, look at our services for [reviewing your product operating or delivery model](/services/reviewing-your-product-operating-or-delivery-model/) and [catalysing delivery teams](/services/catalysing-delivery-teams/). You can also read more about [what people say about working with Boring Magic](/testimonials/).
+If you’re looking to increase team happiness and effectiveness, look at our services for [reviewing your product operating or delivery model](/services/delivery-model-reviews-and-ways-of-working/) and [catalysing delivery teams](/services/supporting-and-energising-delivery-teams/). You can also read more about [what people say about working with Boring Magic](/testimonials/).
