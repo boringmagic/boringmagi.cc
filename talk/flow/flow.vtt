@@ -1,0 +1,581 @@
+WEBVTT
+
+00:00:01.280 --> 00:00:02.800
+<v Steve Messer>Hi everyone, I'm Steve.
+
+00:00:02.800 --> 00:00:08.880
+<v Steve Messer>I'm from Boring Magic and I'm afraid I can't be there today, but I figured I'd give you a little chat instead.
+
+00:00:08.740 --> 00:00:08.820
+<v Steve Messer>uh
+
+00:00:08.980 --> 00:00:10.660
+<v Steve Messer>on flow and how lean
+
+00:00:10.900 --> 00:00:12.660
+<v Steve Messer>principles can help with that.
+
+00:00:13.059 --> 00:00:22.820
+<v Steve Messer>Software teams are often asked to go faster and there are like many factors that can influence the speed at which teams can discover, design and deliver solutions.
+
+00:00:22.400 --> 00:00:25.439
+<v Steve Messer>Uh but those factors aren't always in a team's control.
+
+00:00:25.680 --> 00:00:31.759
+<v Steve Messer>But the thing about Lean Principles is they can offer teams a way to analyze and adapt their operating model, which
+
+00:00:31.960 --> 00:00:35.079
+<v Steve Messer>you might otherwise call your uh ways of working.
+
+00:00:35.320 --> 00:00:39.320
+<v Steve Messer>So I'm just going to talk about how you can go faster with lean principles.
+
+00:00:39.559 --> 00:00:41.879
+<v Steve Messer>But first you're probably asking the question like
+
+00:00:42.040 --> 00:00:43.640
+<v Steve Messer>what is lean?
+
+00:00:43.579 --> 00:00:51.260
+<v Steve Messer>And basically it's a method of manufacturing that emerged from Toyota's production system in the 1950s and 1960s.
+
+00:00:50.940 --> 00:00:55.420
+<v Steve Messer>And it's a system that incorporates methods of production and leadership together.
+
+00:00:55.420 --> 00:00:58.060
+<v Steve Messer>And the early agile community used Lean
+
+00:00:58.220 --> 00:01:02.780
+<v Steve Messer>Principles to inspire methods for making digital products and services.
+
+00:01:02.440 --> 00:01:02.600
+<v Steve Messer>Um
+
+00:01:02.760 --> 00:01:10.120
+<v Steve Messer>and these principles have had influence beyond the production environment and they've been adapted for like business and strategy functions
+
+00:01:10.280 --> 00:01:11.000
+<v Steve Messer>too.
+
+00:01:11.780 --> 00:01:15.460
+<v Steve Messer>There's four books on lean principles that have influenced the way I work.
+
+00:01:15.700 --> 00:01:20.100
+<v Steve Messer>The first one is Lean Software Development by Mary and Tom Poppendieck.
+
+00:01:20.260 --> 00:01:25.540
+<v Steve Messer>And it was really like the earliest of the four books that like sort of set the standard.
+
+00:01:25.200 --> 00:01:26.480
+<v Steve Messer>The next one is one that I
+
+00:01:26.640 --> 00:01:27.440
+<v Steve Messer>got in a secret
+
+00:01:27.600 --> 00:01:27.920
+<v Steve Messer>Santa
+
+00:01:28.080 --> 00:01:29.360
+<v Steve Messer>about ten years ago actually.
+
+00:01:29.360 --> 00:01:31.840
+<v Steve Messer>It's called The Lean Startup by Eric Ries.
+
+00:01:31.840 --> 00:01:36.640
+<v Steve Messer>And this started a big movement for applying lean principles to your startup.
+
+00:01:36.820 --> 00:01:42.100
+<v Steve Messer>including testing out new business models or like growth opportunities.
+
+00:01:42.100 --> 00:01:43.540
+<v Steve Messer>The third one is Lean
+
+00:01:43.700 --> 00:01:44.020
+<v Steve Messer>UX
+
+00:01:44.180 --> 00:01:45.220
+<v Steve Messer>by Jeff Gothelf
+
+00:01:45.460 --> 00:01:46.259
+<v Steve Messer>and Josh Seiden
+
+00:01:46.920 --> 00:01:48.600
+<v Steve Messer>And that's really one of my favourites.
+
+00:01:48.840 --> 00:01:50.360
+<v Steve Messer>I've read that a few times.
+
+00:01:50.600 --> 00:01:56.440
+<v Steve Messer>It really brought together like strategic goals and user experience and brought them much closer together.
+
+00:01:56.420 --> 00:02:02.659
+<v Steve Messer>And it also shifted teams from writing problem statements to writing hypotheses that they could then go and test.
+
+00:02:02.900 --> 00:02:06.580
+<v Steve Messer>And the fourth and final one is the Lean Product Playbook by Dan Olson.
+
+00:02:06.580 --> 00:02:10.500
+<v Steve Messer>And it's relatively similar to the Lean Startup, but it's more of a playbook
+
+00:02:10.240 --> 00:02:10.399
+<v Steve Messer>Um
+
+00:02:10.560 --> 00:02:18.400
+<v Steve Messer>so it sort of gives you the steps and sort of shows you the practice that goes with the theory and just explains how to do things a lot more.
+
+00:02:18.680 --> 00:02:20.200
+<v Steve Messer>The highlight of this one is its
+
+00:02:20.520 --> 00:02:28.519
+<v Steve Messer>emphasis on MVP tests, and so these are experiments that you can run to learn something without building anything.
+
+00:02:29.340 --> 00:02:37.580
+<v Steve Messer>All these books have some principles in their pages and they're all based on the original lean principles from Toyota, so they're all pretty similar.
+
+00:02:37.720 --> 00:02:42.680
+<v Steve Messer>But you do find that combining their approaches can help you like apply lean principles to
+
+00:02:42.920 --> 00:02:45.239
+<v Steve Messer>business model development or strategy
+
+00:02:45.400 --> 00:02:48.760
+<v Steve Messer>or user-centered design and software delivery.
+
+00:02:48.620 --> 00:02:48.780
+<v Steve Messer>Um
+
+00:02:48.940 --> 00:02:53.100
+<v Steve Messer>it's important to put forward a bit of a caveat though that like principles are not rules.
+
+00:02:53.100 --> 00:02:53.260
+<v Steve Messer>Uh
+
+00:02:53.420 --> 00:02:55.900
+<v Steve Messer>principles just guide your thinking and doing.
+
+00:02:55.900 --> 00:02:55.980
+<v Steve Messer>Uh
+
+00:02:56.140 --> 00:02:57.980
+<v Steve Messer>rules say what's right and wrong.
+
+00:02:57.980 --> 00:02:58.300
+<v Steve Messer>So
+
+00:02:58.620 --> 00:03:01.180
+<v Steve Messer>There's no right and wrong way of doing things.
+
+00:03:01.180 --> 00:03:03.980
+<v Steve Messer>These principles are just designed to sort of like help you
+
+00:03:04.140 --> 00:03:04.700
+<v Steve Messer>really and
+
+00:03:04.940 --> 00:03:07.740
+<v Steve Messer>particularly like help you in the day-to-day.
+
+00:03:08.060 --> 00:03:11.180
+<v Steve Messer>I'll go through the principles now and just explain like
+
+00:03:11.740 --> 00:03:14.060
+<v Steve Messer>what they are and where they might be useful.
+
+00:03:14.060 --> 00:03:16.940
+<v Steve Messer>The first one is eliminate waste.
+
+00:03:16.500 --> 00:03:21.380
+<v Steve Messer>And so the purpose of this one is to reduce anything which does not help deliver value to the user.
+
+00:03:21.380 --> 00:03:24.420
+<v Steve Messer>And that might include like partially done work
+
+00:03:24.300 --> 00:03:24.380
+<v Steve Messer>uh
+
+00:03:24.700 --> 00:03:31.260
+<v Steve Messer>scope creep, relearning, task switching, waiting, handoffs, defects, management activities.
+
+00:03:31.260 --> 00:03:35.180
+<v Steve Messer>And really the idea here is that like anything we're doing which is like
+
+00:03:35.340 --> 00:03:39.260
+<v Steve Messer>wasting time or uh causing a drag on things.
+
+00:03:38.740 --> 00:03:38.900
+<v Steve Messer>um
+
+00:03:39.060 --> 00:03:40.260
+<v Steve Messer>we should really look
+
+00:03:40.420 --> 00:03:43.140
+<v Steve Messer>at whether we need it and get rid of it
+
+00:03:43.300 --> 00:03:47.460
+<v Steve Messer>or we should redesign it so that it's a lot quicker and easier to do.
+
+00:03:47.700 --> 00:03:58.020
+<v Steve Messer>And realistically what we're trying to do here is not make sure that we're really quick at generating outputs, but that we're very effective at creating outcomes for users.
+
+00:03:58.560 --> 00:04:01.600
+<v Steve Messer>The second is to amplify learning and so
+
+00:04:01.760 --> 00:04:02.960
+<v Steve Messer>in all of your activities
+
+00:04:03.120 --> 00:04:04.080
+<v Steve Messer>just think about you know
+
+00:04:04.240 --> 00:04:07.760
+<v Steve Messer>building, measuring and what you can learn from that.
+
+00:04:07.560 --> 00:04:12.040
+<v Steve Messer>uh and sort of think about those feedback loops and learning cycles.
+
+00:04:12.040 --> 00:04:13.799
+<v Steve Messer>This is one of the things that the Lean
+
+00:04:13.959 --> 00:04:15.640
+<v Steve Messer>Startup really brought out.
+
+00:04:15.640 --> 00:04:23.800
+<v Steve Messer>And some of the ways you can do that is just like building scrappy prototypes, uh running technical spikes to see like what happens when you like try out a bit of code.
+
+00:04:24.340 --> 00:04:26.260
+<v Steve Messer>Write tests first, because if you
+
+00:04:26.500 --> 00:04:33.220
+<v Steve Messer>run your tests before you're actually deploying your software, you'll work out what doesn't work and that means you can go back and fix it.
+
+00:04:32.800 --> 00:04:34.479
+<v Steve Messer>And think in iterations as well.
+
+00:04:34.479 --> 00:04:35.440
+<v Steve Messer>So like scope work
+
+00:04:35.680 --> 00:04:37.120
+<v Steve Messer>down into small chunks,
+
+00:04:37.440 --> 00:04:39.520
+<v Steve Messer>small things that you can get out early,
+
+00:04:39.919 --> 00:04:41.120
+<v Steve Messer>and then that you can
+
+00:04:41.360 --> 00:04:43.919
+<v Steve Messer>iterate and improve later on.
+
+00:04:44.820 --> 00:04:47.780
+<v Steve Messer>The third one is to decide as late as possible.
+
+00:04:47.780 --> 00:04:52.020
+<v Steve Messer>And what that really means is that you're calling out the assumptions or the uncertainties.
+
+00:04:52.420 --> 00:04:55.860
+<v Steve Messer>really really early, you're trying out different options
+
+00:04:56.020 --> 00:05:05.300
+<v Steve Messer>and then you're building up all of the evidence that you need to make those decisions and you and you make those decisions based on the facts that you've just generated
+
+00:05:05.400 --> 00:05:10.759
+<v Steve Messer>And so what this is really saying is like, well, we should just like try out a whole bunch of different things.
+
+00:05:10.919 --> 00:05:17.560
+<v Steve Messer>We should also make sure uh what we need to learn before we commit to something, and it's only once we've got the evidence to like
+
+00:05:17.720 --> 00:05:24.680
+<v Steve Messer>confidently say what should go forward or what should go out there that we actually make that final decision.
+
+00:05:24.680 --> 00:05:27.880
+<v Steve Messer>The fourth one, deliver as fast as possible.
+
+00:05:28.060 --> 00:05:28.620
+<v Steve Messer>And so
+
+00:05:28.780 --> 00:05:32.620
+<v Steve Messer>shorter cycles can help improve your learning and communication,
+
+00:05:32.780 --> 00:05:35.900
+<v Steve Messer>and it can also help you meet users' needs as soon as possible
+
+00:05:36.060 --> 00:05:37.020
+<v Steve Messer>as well.
+
+00:05:36.760 --> 00:05:37.720
+<v Steve Messer>um and then like
+
+00:05:37.880 --> 00:05:40.840
+<v Steve Messer>reduce the amount of work that you've got in progress.
+
+00:05:40.840 --> 00:05:47.240
+<v Steve Messer>If you've got loads of things going on at the same time, you're gonna be splitting your attention and splitting your focus on things.
+
+00:05:47.240 --> 00:05:47.400
+<v Steve Messer>Um
+
+00:05:47.560 --> 00:05:51.160
+<v Steve Messer>so if you just focus on working on one thing at a time
+
+00:05:51.340 --> 00:05:52.380
+<v Steve Messer>as a team,
+
+00:05:52.780 --> 00:05:56.540
+<v Steve Messer>you'll move as fast as you possibly can to get that thing out.
+
+00:05:56.860 --> 00:05:59.980
+<v Steve Messer>And you'll have much more time and context to actually consider
+
+00:06:00.140 --> 00:06:00.380
+<v Steve Messer>like
+
+00:06:00.620 --> 00:06:04.780
+<v Steve Messer>what it is that uh needs to be done or what needs to be designed
+
+00:06:04.800 --> 00:06:09.280
+<v Steve Messer>And you can actually deal with all the complexity that comes to you as well.
+
+00:06:09.280 --> 00:06:11.280
+<v Steve Messer>Really important one for the managers,
+
+00:06:11.680 --> 00:06:13.199
+<v Steve Messer>empower the team.
+
+00:06:13.780 --> 00:06:14.020
+<v Steve Messer>So
+
+00:06:14.180 --> 00:06:17.540
+<v Steve Messer>really when you're on a team you need to like figure it out together
+
+00:06:17.699 --> 00:06:20.979
+<v Steve Messer>and you need to do that sometimes with your managers as well
+
+00:06:20.800 --> 00:06:27.199
+<v Steve Messer>So what I recommend is that managers provide goals and they encourage progress and they spot issues and remove impediments.
+
+00:06:27.199 --> 00:06:30.479
+<v Steve Messer>But the people on a team, like designers, developers and data engineers
+
+00:06:30.500 --> 00:06:30.580
+<v Steve Messer>they
+
+00:06:30.820 --> 00:06:35.940
+<v Steve Messer>should be the ones suggesting how to achieve a goal and feed it into continuous improvement.
+
+00:06:37.540 --> 00:06:38.980
+<v Steve Messer>Build integrity in.
+
+00:06:38.980 --> 00:06:40.420
+<v Steve Messer>This is a really important
+
+00:06:40.740 --> 00:06:41.380
+<v Steve Messer>one.
+
+00:06:41.820 --> 00:06:42.060
+<v Steve Messer>Like
+
+00:06:42.300 --> 00:06:43.900
+<v Steve Messer>agility needs quality.
+
+00:06:44.140 --> 00:06:47.820
+<v Steve Messer>If you want to move fast, then you need to build quality as you're going along.
+
+00:06:47.820 --> 00:06:52.300
+<v Steve Messer>And that's where automated tests and like proven design patterns can really help you
+
+00:06:52.480 --> 00:06:56.560
+<v Steve Messer>move quickly here and allow you to focus on the smaller parts of the system.
+
+00:06:56.960 --> 00:06:59.360
+<v Steve Messer>What I mean by design patterns is
+
+00:06:59.600 --> 00:07:02.240
+<v Steve Messer>if you've got a design like a checkout flow
+
+00:07:02.560 --> 00:07:02.800
+<v Steve Messer>or
+
+00:07:03.120 --> 00:07:05.200
+<v Steve Messer>you know a particular part of a form
+
+00:07:05.460 --> 00:07:05.620
+<v Steve Messer>Uh
+
+00:07:05.780 --> 00:07:07.139
+<v Steve Messer>that's not really a novel problem.
+
+00:07:07.139 --> 00:07:09.220
+<v Steve Messer>You don't need to like reinvent the wheel.
+
+00:07:09.220 --> 00:07:10.979
+<v Steve Messer>Um usually there's lots of
+
+00:07:11.220 --> 00:07:11.780
+<v Steve Messer>uh like
+
+00:07:11.940 --> 00:07:13.300
+<v Steve Messer>patterns out there
+
+00:07:13.260 --> 00:07:17.500
+<v Steve Messer>and and things that uh people are familiar with doing out there on the web or the internet.
+
+00:07:17.500 --> 00:07:21.580
+<v Steve Messer>And so you just choose what's most familiar to everyone and you go with that.
+
+00:07:21.580 --> 00:07:22.860
+<v Steve Messer>And you only sort of
+
+00:07:23.020 --> 00:07:23.340
+<v Steve Messer>uh
+
+00:07:23.920 --> 00:07:24.160
+<v Steve Messer>add
+
+00:07:24.400 --> 00:07:26.480
+<v Steve Messer>any nuance or like special detail
+
+00:07:26.640 --> 00:07:27.440
+<v Steve Messer>if necessary
+
+00:07:27.680 --> 00:07:28.720
+<v Steve Messer>really.
+
+00:07:29.600 --> 00:07:32.800
+<v Steve Messer>A regular flow of insights to act on aids agility.
+
+00:07:32.800 --> 00:07:36.800
+<v Steve Messer>So this means like you really do need to be speaking to your users quite often.
+
+00:07:36.800 --> 00:07:37.040
+<v Steve Messer>You need
+
+00:07:37.160 --> 00:07:41.080
+<v Steve Messer>to be understanding how they're using the software and this just helps you understand
+
+00:07:41.240 --> 00:07:41.880
+<v Steve Messer>like uh
+
+00:07:42.040 --> 00:07:42.360
+<v Steve Messer>yeah
+
+00:07:42.520 --> 00:07:44.600
+<v Steve Messer>like what you're building how well it's working
+
+00:07:44.760 --> 00:07:47.640
+<v Steve Messer>and then what you might need to change as a result
+
+00:07:48.460 --> 00:07:51.180
+<v Steve Messer>And the final one is optimize the whole.
+
+00:07:51.180 --> 00:07:57.740
+<v Steve Messer>So focus on the entire value stream, like the entire workflow for where ideas start and then how work gets
+
+00:07:58.060 --> 00:07:59.979
+<v Steve Messer>produced and put in front of users and
+
+00:08:00.220 --> 00:08:01.500
+<v Steve Messer>released.
+
+00:08:01.420 --> 00:08:06.460
+<v Steve Messer>Focus on all of that, optimizing the whole thing, not just individual tasks.
+
+00:08:06.460 --> 00:08:13.020
+<v Steve Messer>And so this means like thinking about the handover points between different people or different teams as well.
+
+00:08:12.740 --> 00:08:15.860
+<v Steve Messer>You really want to align strategy with development
+
+00:08:16.180 --> 00:08:21.220
+<v Steve Messer>and you want to consider the entire user experience and the design process as well.
+
+00:08:22.640 --> 00:08:22.960
+<v Steve Messer>So
+
+00:08:23.280 --> 00:08:26.880
+<v Steve Messer>if those seem like too many to get started with, I just want to
+
+00:08:27.200 --> 00:08:31.200
+<v Steve Messer>introduce like three simpler principles which might help you go faster.
+
+00:08:31.240 --> 00:08:37.880
+<v Steve Messer>Um I came across these in a book about running, which doesn't really seem like the place that you'd find inspiration about product management.
+
+00:08:38.200 --> 00:08:42.280
+<v Steve Messer>But yeah, it just sort of inspired me and it reminded me of the Lean Principles
+
+00:08:42.599 --> 00:08:43.800
+<v Steve Messer>and it sort of uh
+
+00:08:43.960 --> 00:08:45.960
+<v Steve Messer>it feels quite good as well.
+
+00:08:46.480 --> 00:08:46.639
+<v Steve Messer>So
+
+00:08:46.800 --> 00:08:49.600
+<v Steve Messer>what you want to do is think easy, light and smooth.
+
+00:08:49.839 --> 00:08:56.639
+<v Steve Messer>This comes from a man called Micah True who lived in the Mexican desert uh desert and went running with the local Native Americans.
+
+00:08:56.600 --> 00:08:59.720
+<v Steve Messer>They called him Caballo Blanco, which means white horse
+
+00:08:59.880 --> 00:09:01.320
+<v Steve Messer>because of his speed.
+
+00:09:01.640 --> 00:09:02.840
+<v Steve Messer>And this is what he said.
+
+00:09:02.840 --> 00:09:07.480
+<v Steve Messer>He said, you start with easy because if that's all you get, that's not so bad.
+
+00:09:07.339 --> 00:09:08.699
+<v Steve Messer>Then work on light.
+
+00:09:08.699 --> 00:09:13.339
+<v Steve Messer>Make it effortless, like you don't give a shit how high the hill is or how far you've got to go.
+
+00:09:13.339 --> 00:09:18.459
+<v Steve Messer>And then when you've practiced that so long that you forget you're practicing, work on making it smooth
+
+00:09:18.980 --> 00:09:21.860
+<v Steve Messer>And then, you know, you won't have to worry about that last one.
+
+00:09:21.860 --> 00:09:24.260
+<v Steve Messer>If you get those three right, you'll be fast.
+
+00:09:24.260 --> 00:09:29.780
+<v Steve Messer>And I think that's something that uh as teams you can do every cycle or sprint, you know.
+
+00:09:29.459 --> 00:09:36.019
+<v Steve Messer>Just find one thing to make easier, one thing to make lighter, and one thing to make smoother and fast
+
+00:09:36.180 --> 00:09:37.779
+<v Steve Messer>will happen naturally.
+
+00:09:38.560 --> 00:09:39.759
+<v Steve Messer>Thank you for that.
+
+00:09:40.160 --> 00:09:41.519
+<v Steve Messer>If you want to read that,
+
+00:09:41.759 --> 00:09:45.199
+<v Steve Messer>you can find it on my blog at boringmagi.cc.
+
+00:09:45.199 --> 00:09:47.199
+<v Steve Messer>You can also find it at boringmagic.co.uk
+
+00:09:47.519 --> 00:09:49.839
+<v Steve Messer>and it will just redirect you to that URL.
+
+00:09:50.079 --> 00:09:50.880
+<v Steve Messer>But yeah, hopefully
+
+00:09:51.040 --> 00:09:52.480
+<v Steve Messer>I'll see you folks.
+
+00:09:52.560 --> 00:09:53.040
+<v Steve Messer>Sometime
+
+00:09:53.200 --> 00:09:53.840
+<v Steve Messer>soon
+
