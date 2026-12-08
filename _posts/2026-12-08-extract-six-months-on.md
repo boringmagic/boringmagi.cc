@@ -17,7 +17,7 @@ Extract launched to local planning authorities across England in June, and six m
 
 ## What councils have done with Extrac
 
-Medway Council** has digitised more than 650 tree preservation orders, most of them from the 1960s. Officers review each result before saving it, and their feature requests have shaped the iteration of the product.
+Medway Council has digitised more than 650 tree preservation orders, most of them from the 1960s. Officers review each result before saving it, and their feature requests have shaped the iteration of the product.
 
 South Staffordshire Council gave it a 1958 order covering 330 trees, with handwritten edits and a faded map spread across several sheets. Extract plotted it accurately. One officer reckoned doing it by hand ‘would probably have taken weeks’.
 
