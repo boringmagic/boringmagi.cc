@@ -91,7 +91,7 @@ In February 2026, when my contract was nearing its end, we handed Extract over t
 
 In June 2025, [the Prime Minister announced Extract at London Tech Week](https://www.gov.uk/government/news/pm-unveils-ai-breakthrough-to-slash-planning-delays-and-help-build-15-million-homes-6-june-2025){:target="_blank"}, committing to roll it out across England. It became one of the Prime Minister’s AI Exemplars – a recognition of its potential to deliver at national scale.
 
-At the time of writing Extract is still in alpha, transitioning to beta soon, and the clearest measure of impact will come when it reaches councils at scale. But the early signals are strong:
+The early signals on impact from the alpha were strong:
 
 * The incubation achieved **100% extraction** of all expected text fields, **94% date accuracy**, and **90% of AI-traced polygon shapes** matching the human-drawn ground truth to a high standard
 * Testing with local planning authorities in alpha showed Extract reducing document conversion time from around 1 hour to **3–15 minutes per document** – a saving of **75,000 to 95,000 hours** of GIS officer time across 100,000 documents
@@ -103,7 +103,12 @@ At the time of writing Extract is still in alpha, transitioning to beta soon, an
 
 The roadmap we put together takes Extract through private and public beta phases, with a live service for local planning authorities planned for 2026. You can read more on [i.AI’s project page for Extract](https://ai.gov.uk/our-work/planning/#extract){:target="_blank"}.
 
-_Update: [Extract was launched](https://www.gov.uk/government/news/ai-tool-to-slash-planning-decision-times-as-government-accelerates-push-to-build-15-million-homes) to England's local planning authorities in June 2026._
+[Extract was launched](https://www.gov.uk/government/news/ai-tool-to-slash-planning-decision-times-as-government-accelerates-push-to-build-15-million-homes) to England's local planning authorities in June 2026. Since then, [MHCLG has shared six months of real-world results](https://mhclgdigital.blog.gov.uk/2026/12/07/how-local-planning-authorities-are-using-extract-6-months-of-real-results/){:target="_blank"}:
+
+* **Medway Council** has digitised **more than 650 tree preservation orders**, most dating back to the 1960s
+* **South Staffordshire Council** used Extract to plot a 1958 tree preservation order covering 330 trees from a faded, hand-annotated, multi-sheet map – a job one officer said ‘would probably have taken weeks’ by hand
+* **Royal Borough of Kingston upon Thames** is using Extract to split tree preservation orders that were digitised as areas into individual records for each tree – improving accuracy, not just speed
+* **Swale Borough Council** found that Extract could plot an applicant’s site plan accurately, which led directly to a new site boundary extraction feature in November 2026
 
 ## Want to do something similar?
 
